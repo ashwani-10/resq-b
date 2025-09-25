@@ -1,0 +1,13 @@
+package com.example.ResQ;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class ResQApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
